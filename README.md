@@ -1,0 +1,2 @@
+# Marketing-Regression-Analysis-and-Research-Design
+This project analyzes how headline sentiment, news topics and publishing sources influence Facebook popularity using 81,634 news articles. It applies multiple linear regression, exploratory data analysis, robust statistical inference and sensitivity analysis in R, alongside experimental research design to inform evidence-based marketing strategies.
